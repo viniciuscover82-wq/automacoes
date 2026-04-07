@@ -5,3 +5,4 @@ beautifulsoup4==4.12.2
 lxml==4.9.3
 openmeteo-requests==1.0.1
 pandas==2.0.3
+firebird-driver==1.10.0
